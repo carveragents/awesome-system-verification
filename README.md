@@ -153,6 +153,7 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 - [Testfold](https://testfold.ai) - Verification-first testing for AI-built software.
 - [A benchmark for vericoding](https://popl26.sigplan.org/details/dafny-2026-papers/13/A-benchmark-for-vericoding-formally-verified-program-synthesis) - POPL 2026: generating formally verified code from specs in Lean, Verus and Dafny.
 - [AlgoVeri](https://arxiv.org/abs/2602.09464) - Aligned vericoding benchmark of classical algorithms across Dafny, Verus and Lean.
+- [TheoremOS Lean verification replay](https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys) - Local Lean 4 example that shows a rejected proof candidate, the repaired proof, and verification against the original goals.
 - [Software Engineering at Google: Testing](https://abseil.io/resources/swe-book/html/ch11.html) - Free book chapters on testing at scale.
 
 ## Regulatory and Compliance Verification
